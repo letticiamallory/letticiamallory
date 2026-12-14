@@ -112,21 +112,6 @@ Projects are grouped by their primary engineering domain. Category pins make eac
       <br/><br/>
       <code>TypeScript</code> <code>NestJS</code> <code>PostgreSQL</code> <code>Computer Vision</code>
     </td>
-    <td width="50%" valign="top">
-      <h3>PLATFORM ENGINEERING</h3>
-      Backend and platform practices applied across projects:
-      <ul>
-        <li>REST API design and service integration</li>
-        <li>Hexagonal architecture and domain boundaries</li>
-        <li>Asynchronous workers and concurrent pipelines</li>
-        <li>PostgreSQL data modeling and persistence</li>
-        <li>Docker, testing and observability</li>
-      </ul>
-    </td>
-  </tr>
-</table>TECHNOLOGY STACK
-Original stack badges — preserved without changes.
-
-<p align="center">
+   <p align="center">
   <img src="https://raw.githubusercontent.com/letticiamallory/letticiamallory/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
 </p>
