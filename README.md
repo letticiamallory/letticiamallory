@@ -4,16 +4,16 @@
 
 <p>
   <a href="https://www.linkedin.com/in/letticia-mallory">
-    <img alt="LinkedIn" src="https://custom-icon-badges.demolab.com/badge/-LinkedIn-c084fc?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img alt="LinkedIn" src="https://custom-icon-badges.demolab.com/badge/-LinkedIn-102A3A?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:letticiamscassim@gmail.com">
-    <img alt="Email" src="https://custom-icon-badges.demolab.com/badge/-Email-c084fc?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img alt="Email" src="https://custom-icon-badges.demolab.com/badge/-Email-102A3A?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/letticiamallory?tab=followers">
-    <img alt="Followers" src="https://custom-icon-badges.demolab.com/github/followers/letticiamallory?color=white&labelColor=c084fc&style=for-the-badge&logo=github&label=Followers&logoColor=white"/>
+    <img alt="Followers" src="https://custom-icon-badges.demolab.com/github/followers/letticiamallory?color=white&labelColor=102A3A&style=for-the-badge&logo=github&label=Followers&logoColor=white"/>
   </a>
   <a href="https://github.com/letticiamallory?tab=repositories&sort=stargazers">
-    <img alt="Stars" src="https://custom-icon-badges.demolab.com/github/stars/letticiamallory?color=white&labelColor=c084fc&style=for-the-badge&logo=github&label=Stars&logoColor=white"/>
+    <img alt="Stars" src="https://custom-icon-badges.demolab.com/github/stars/letticiamallory?color=white&labelColor=102A3A&style=for-the-badge&logo=github&label=Stars&logoColor=white"/>
   </a>
 </p>
 
@@ -21,7 +21,7 @@
 
 ---
 
-## `01` / ABOUT
+## ABOUT
 
 I'm a software developer focused on **AI Engineering, backend architecture and intelligent systems**.
 
@@ -37,11 +37,11 @@ I build applications that go beyond basic model integrations, combining orchestr
 
 ---
 
-## `02` / SELECTED WORK
+## SELECTED WORK
 
 Projects are grouped by their primary engineering domain. Category pins make each area easy to scan.
 
-### <img src="https://img.shields.io/badge/📌-AI%20ENGINEERING-95f9ff?style=flat-square&labelColor=17191f" alt="AI Engineering"/>
+### <img src="https://img.shields.io/badge/📌-AI%20ENGINEERING-102A3A?style=flat-square&labelColor=17191f" alt="AI Engineering"/>
 
 <sub>INTELLIGENT SYSTEMS · MULTI-AGENT ARCHITECTURES · GENERATIVE AI</sub>
 
@@ -196,22 +196,6 @@ Backend and platform practices applied across projects:
 [![skills](https://skillicons.dev/icons?i=js,ts,nodejs,nestjs,express,react,postgres,docker,git&theme=dark)](https://skillicons.dev)
 
 ---
-
-## `04` / GITHUB ACTIVITY
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=letticiamallory&show_icons=true&hide_border=true&bg_color=0e0f12&title_color=95f9ff&icon_color=a995e8&text_color=f0eee7" height="165" alt="GitHub statistics"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=letticiamallory&theme=transparent&hide_border=true&background=0E0F12&ring=95F9FF&fire=C17A5E&currStreakLabel=95F9FF&sideLabels=F0EEE7&dates=A5A5AD" height="165" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=letticiamallory&bg_color=0e0f12&color=f0eee7&line=95f9ff&point=a995e8&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
-</p>
-
-### Contribution snake
-
-**Original snake game — unchanged.**
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/letticiamallory/letticiamallory/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
 </p>
