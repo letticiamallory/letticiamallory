@@ -174,8 +174,7 @@ Projects are grouped by their primary engineering domain. Category pins make eac
 </td>
 
   </tr>
-</table>TECHNOLOGY STACK
-Original stack badges — preserved without changes.
+</table>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/letticiamallory/letticiamallory/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
