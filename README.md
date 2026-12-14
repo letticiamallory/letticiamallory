@@ -11,18 +11,10 @@
   <a href="https://github.com/letticiamallory?tab=repositories&sort=stargazers">
     <img alt="Stars" src="https://custom-icon-badges.demolab.com/github/stars/letticiamallory?color=white&labelColor=102A3A&style=for-the-badge&logo=github&label=Stars&logoColor=white"/>
   </a>
-</p></div>ABOUT
-I'm a software developer focused on AI Engineering, backend architecture and intelligent systems.
+</p></div>
 
-I build applications that go beyond basic model integrations, combining orchestration, data processing, evaluation, observability and reliable software architecture.
-- LLM-powered applications and multi-agent systems
-- AI pipelines, generation and evaluation
-- Backend architecture, APIs and asynchronous processing
-- Financial modeling and decision-support systems
-- Production-oriented engineering and system reliability
-Good AI engineering is not just about making a model work. It's about engineering the system around it.
+# SELECTED WORK
 
-SELECTED WORK
 Projects are grouped by their primary engineering domain. Category pins make each area easy to scan.
 <img src="https://img.shields.io/badge/📌-AI%20ENGINEERING-102A3A?style=flat-square&labelColor=17191f" alt="AI Engineering"/>
 <sub>INTELLIGENT SYSTEMS · MULTI-AGENT ARCHITECTURES · GENERATIVE AI</sub>
