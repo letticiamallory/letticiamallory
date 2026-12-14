@@ -16,6 +16,28 @@
   </p>
 </div>
 
+# MINHA STACK
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,nestjs,express,fastapi,react,nextjs,postgres,redis,docker,git,github&theme=dark" alt="Linguagens, frameworks e ferramentas"/>
+</p><p align="left">
+  <img src="https://img.shields.io/badge/React%20Native-102A3A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/>
+  <img src="https://img.shields.io/badge/Expo-102A3A?style=flat-square&logo=expo&logoColor=white" alt="Expo"/>
+  <img src="https://img.shields.io/badge/LangGraph-102A3A?style=flat-square" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/FAISS-102A3A?style=flat-square" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/Sentence%20Transformers-102A3A?style=flat-square" alt="Sentence Transformers"/>
+  <img src="https://img.shields.io/badge/Celery-102A3A?style=flat-square&logo=celery&logoColor=white" alt="Celery"/>
+  <img src="https://img.shields.io/badge/MinIO-102A3A?style=flat-square&logo=minio&logoColor=C72E49" alt="MinIO"/>
+  <img src="https://img.shields.io/badge/Drizzle%20ORM-102A3A?style=flat-square&logo=drizzle&logoColor=C5F74F" alt="Drizzle ORM"/>
+  <img src="https://img.shields.io/badge/Playwright-102A3A?style=flat-square&logo=playwright&logoColor=45BA4B" alt="Playwright"/>
+  <img src="https://img.shields.io/badge/Vitest-102A3A?style=flat-square&logo=vitest&logoColor=6E9F18" alt="Vitest"/>
+  <img src="https://img.shields.io/badge/Vercel-102A3A?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/OpenRouter-102A3A?style=flat-square" alt="OpenRouter"/>
+  <img src="https://img.shields.io/badge/Langfuse-102A3A?style=flat-square" alt="Langfuse"/>
+  <img src="https://img.shields.io/badge/Gemini-102A3A?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/OpenTripPlanner-102A3A?style=flat-square" alt="OpenTripPlanner"/>
+</p>
+
 # SELECTED WORK
 
 Projects are grouped by their primary engineering domain. Category pins make each area easy to scan.
@@ -174,8 +196,6 @@ Projects are grouped by their primary engineering domain. Category pins make eac
 </td>
 
   </tr>
-</table>
-
-<p align="center">
+</table><p align="center">
   <img src="https://raw.githubusercontent.com/letticiamallory/letticiamallory/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
 </p>
