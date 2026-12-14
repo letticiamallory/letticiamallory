@@ -59,7 +59,7 @@ Projects are grouped by their primary engineering domain. Category pins make eac
   <tr>
     <td width="50%" valign="top">
       <p><img src="https://img.shields.io/badge/📌%20VALUATION%20SYSTEMS-102A3A?style=flat-square&labelColor=22252d" alt="Valuation"/></p>
-      <img src="./valuation.png" width="100%" alt="Valuation project cover"/>
+      <img src="./valuation.jpeg" width="100%" alt="Valuation project cover"/>
       <h3>VALUATION</h3>
       A financial valuation platform combining analytical models, market data and decision-support workflows.
       <br/><br/>
