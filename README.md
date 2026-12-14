@@ -2,15 +2,6 @@
 
 <img src="./hero-banner.png" width="100%" alt="Letticia Mallory — AI Engineer" />
 
-<img src="./mascote_ai_loop.gif" width="180" alt="Animated AI cat mascot" />
-
-# LETTICIA MALLORY
-
-### AI ENGINEER · BACKEND & INTELLIGENT SYSTEMS
-
-**Building applications with foundation models.**  
-Engineering intelligent systems from model behavior to production.
-
 <p>
   <a href="https://www.linkedin.com/in/letticia-mallory">
     <img alt="LinkedIn" src="https://custom-icon-badges.demolab.com/badge/-LinkedIn-c084fc?style=for-the-badge&logo=linkedin&logoColor=white"/>
