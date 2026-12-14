@@ -76,6 +76,7 @@ Projects are grouped by their primary engineering domain. Category pins make eac
     </td>
     <td width="50%" valign="top">
       <p><img src="https://img.shields.io/badge/📌%20FINANCIAL%20DIAGNOSTICS-102A3A?style=flat-square&labelColor=22252d" alt="Financial Diagnostics"/></p>
+      <img src="./diagnostico_express.jpeg" width="100%" alt="Diagnóstico Express project cover"/>
       <h3>DIAGNÓSTICO EXPRESS</h3>
       A financial-diagnostics product for small and medium-sized businesses.
       <br/><br/>
@@ -92,6 +93,7 @@ Projects are grouped by their primary engineering domain. Category pins make eac
   <tr>
     <td colspan="2" valign="top">
       <p><img src="https://img.shields.io/badge/📌%20FINANCIAL%20INTELLIGENCE-102A3A?style=flat-square&labelColor=22252d" alt="Financial Intelligence"/></p>
+       <img src="./prato_cheio.jpeg" width="100%" alt="Diagnóstico Express project cover"/>
       <h3>PRATO-CHEIO</h3>
       A financial-intelligence product concept for restaurants, with dashboards and operational views for cash flow, income statements, menu, production, inventory and alerts.
       <br/><br/>
@@ -104,6 +106,7 @@ Projects are grouped by their primary engineering domain. Category pins make eac
   <tr>
     <td width="50%" valign="top">
       <p><img src="https://img.shields.io/badge/📌%20BACKEND%20%26%20API-102A3A?style=flat-square&labelColor=22252d" alt="Backend API"/></p>
+       <img src="./mobility.jpeg" width="100%" alt="Diagnóstico Express project cover"/>
       <h3>MOBILITY API</h3>
       A backend/API project in the inclusive-mobility domain, combining service development and computer-vision-related capabilities.
       <br/><br/>
