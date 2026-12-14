@@ -22,7 +22,7 @@ Projects are grouped by their primary engineering domain. Category pins make eac
   <tr>
     <td width="50%" valign="top">
       <p><img src="https://img.shields.io/badge/📌%20AI%20SYSTEMS-102A3A?style=flat-square&labelColor=22252d" alt="AI Systems"/></p>
-      <img src="./arquitetura_fraude.png" width="100%" alt="ArquiteturaFraude project cover"/>
+      <img src="./arquitetura_fraude.jpeg" width="100%" alt="ArquiteturaFraude project cover"/>
       <h3>ARQUITETURAFRAUDE</h3>
       A multi-agent fraud-analysis architecture combining deterministic rules, semantic retrieval and LLM-based analysis.
       <br/><br/>
@@ -39,7 +39,7 @@ Projects are grouped by their primary engineering domain. Category pins make eac
     </td>
     <td width="50%" valign="top">
       <p><img src="https://img.shields.io/badge/📌%20GENERATIVE%20AI-102A3A?style=flat-square&labelColor=22252d" alt="Generative AI"/></p>
-      <img src="./vitrine_ai.png" width="100%" alt="VitrineAI project cover"/>
+      <img src="./vitrine_ai.jpeg" width="100%" alt="VitrineAI project cover"/>
       <h3>VITRINEAI</h3>
       An AI-powered content-generation workflow for e-commerce, with specialized agents for asset creation and validation.
       <br/><br/>
