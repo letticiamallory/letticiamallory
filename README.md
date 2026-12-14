@@ -16,7 +16,7 @@
   </p>
 </div>
 
-# MINHA STACK
+# STACK
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,nestjs,express,fastapi,react,nextjs,postgres,redis,docker,git,github&theme=dark" alt="Linguagens, frameworks e ferramentas"/>
