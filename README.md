@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./hero-banner.png" width="100%" alt="Letticia Mallory — AI Engineer" />
+<img src="./BANNER_ROBO" width="100%" alt="Letticia Mallory — AI Engineer" />
 
 <p>
   <a href="https://www.linkedin.com/in/letticia-mallory">
