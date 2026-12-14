@@ -1,9 +1,8 @@
-[README.md](https://github.com/user-attachments/files/36338182/README.md)
 <div align="center">
 
-<img src="./assets/hero-banner.png" width="100%" alt="Letticia Mallory — AI Engineer" />
+<img src="./hero-banner.png" width="100%" alt="Letticia Mallory — AI Engineer" />
 
-<img src="./assets/mascote_ai_loop.gif" width="180" alt="Animated AI cat mascot" />
+<img src="./mascote_ai_loop.gif" width="180" alt="Animated AI cat mascot" />
 
 # LETTICIA MALLORY
 
@@ -59,7 +58,7 @@ Projects are grouped by their primary engineering domain. Category pins make eac
 <tr>
 <td width="50%" valign="top">
 
-<img src="./assets/arquitetura-fraude.png" width="100%" alt="ArquiteturaFraude project cover"/>
+<img src="./arquitetura-fraude.png" width="100%" alt="ArquiteturaFraude project cover"/>
 
 **01 / ARQUITETURAFRAUDE**
 
@@ -80,7 +79,7 @@ A multi-agent fraud-analysis architecture combining deterministic rules, semanti
 </td>
 <td width="50%" valign="top">
 
-<img src="./assets/vitrine-ai.png" width="100%" alt="VitrineAI project cover"/>
+<img src="./vitrine-ai.png" width="100%" alt="VitrineAI project cover"/>
 
 **02 / VITRINEAI**
 
@@ -110,7 +109,7 @@ An AI-powered content-generation workflow for e-commerce, with specialized agent
 <tr>
 <td width="50%" valign="top">
 
-<img src="./assets/valuation.png" width="100%" alt="Valuation project cover"/>
+<img src="./valuation.png" width="100%" alt="Valuation project cover"/>
 
 **03 / VALUATION**
 
